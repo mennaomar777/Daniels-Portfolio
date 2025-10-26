@@ -1,0 +1,32 @@
+@media screen and (max-width:992px){
+    header .header-content h1{
+        font-size: 50px !important;
+        padding-left: 20%;
+    }
+    .about-title{
+        margin-top: 3rem;
+    }
+}
+@media screen and (max-width:768px){
+    header .header-content h1{
+        font-size: 40px !important;
+        padding-left: 20%;
+    }
+    .container{
+        max-width: 100%;
+    }
+}
+@media screen and (max-width:600px){
+    header .header-content h1{
+        font-size: 20px !important;
+        padding-left: 20%;
+        width: 300px;  
+    }
+}
+@media screen and (max-width:576px){
+    
+    .about .container .about-content{
+        padding-inline: 20px;
+    }
+   
+}
